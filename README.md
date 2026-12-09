@@ -31,7 +31,7 @@ Remaining setup:
 </h1>
 
 <h3 align="center">
-  VLSI Design Engineer | RTL Design | Digital Verification | FPGA Design
+  VLSI Design Engineer | RTL Design | Digital Verification | FPGA Design | Physical design
 </h3>
 
 <p align="center">
@@ -88,7 +88,7 @@ My technical interests include RTL design, digital verification, FPGA implementa
 - 📡 **Areas of Interest:** Testing, Verification and Wireless Communication
 - 📄 **Research Publication:** Research Conclave PSG Tech 2026
 - 📍 **Location:** Tamil Nadu, India
-- 📫 **Email:** 24mv32@psgtech.ac.in
+- 📫 **Email:** krithikkawin@gmail.com
 
     </td>
     <td width="35%" align="center" valign="middle">
